@@ -47,10 +47,38 @@
 
 * As a logged in user, I want to add a product to my store.
   * When I'm on the `/my-store` page:
-    * I can click on the "Add Product" button to be taken to a form where I can upload the product name, description, images, and price.
+    * I can click on the "Add Product" button to be taken to a form where I can upload the product name, description, images, price etc.
     * After successfully completing the form with valid data:
       * I would like to be redirected to my store with the new product displayed.
         * So that I know my product is now available for customers to view and purchase.
   * When invalid data is entered on the new product form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid data.
       * So that I can try again without having to re-enter data that I previously successfully entered.
+
+### Viewing Products
+
+* As a logged in or logged out user, I want to view products.
+  * When I'm on the `/products` page or any product-specific page:
+    * I can click on a product to view its details.
+      * So that I can learn more about the product and decide if I want to purchase it.
+
+### Updating Products
+
+* As a logged in user, I want to update information about one of my products.
+  * When I'm on any page where I can view a product I listed:
+    * I can click on an "Edit Product" button to be taken to a form to update the product's information, including name, description, images, price etc.
+    * After successfully completing the form with valid data:
+      * I would like to be redirected to my store with the updated product.
+        * So that I can see that my product has been successfully updated.
+  * When invalid data is entered on the edit product form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid data.
+      * So that I can try again without having to re-enter data that I previously successfully entered.
+
+### Deleting Products
+
+* As a logged in user, I want to delete one of my products.
+  * When I'm on any page where I can view a product I listed:
+    * I can click on a "Delete Product" button to remove the product from my store.
+      * So that I can manage my product listings effectively.
+
+
