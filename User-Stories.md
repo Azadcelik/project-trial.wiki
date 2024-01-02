@@ -39,3 +39,15 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a home page.
       * So that I can easily log out to keep my information secure.
+
+### Creating Products
+
+* As a logged in user, I want to add a product to my store.
+  * When I'm on the `/my-store` page:
+    * I can click on the "Add Product" button to be taken to a form where I can upload the product name, description, images, and price.
+    * After successfully completing the form with valid data:
+      * I would like to be redirected to my store with the new product displayed.
+        * So that I know my product is now available for customers to view and purchase.
+  * When invalid data is entered on the new product form:
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid data.
+      * So that I can try again without having to re-enter data that I previously successfully entered.
