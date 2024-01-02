@@ -4,8 +4,30 @@
 * Users should be able to update their uploaded products.
 * Users should be able to delete their uploaded products.
 
+
 # Comments
 * Users should be able to view all reviews for a product
 * Users should be able to create review for other user's products
 * Users should be able to update their review for product 
 * Users should be able to delete their review for product
+
+
+# Favorite
+* Users should be able to view products in their favorite list
+* Users should be able to add products to their favorite list
+* Users should be able to remove products from their favorite list
+
+
+# Shopping Cart
+* User should be able to view products in shopping cart
+* User should be able to add products to their Shopping cart
+* Users should be able to delete products from their Shopping cart
+
+# Product Images
+* Users should be able to view product images
+* Users should be able to create product images
+* Users should be able to update product images
+* Users should be able to delete product images
+
+#Order 
+* User should be able to create order
