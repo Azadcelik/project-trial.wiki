@@ -40,6 +40,9 @@
     * I can log out of my account and be redirected to a home page.
       * So that I can easily log out to keep my information secure.
 
+
+## Products
+
 ### Creating Products
 
 * As a logged in user, I want to add a product to my store.
