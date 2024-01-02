@@ -29,5 +29,5 @@
 * Users should be able to update product images
 * Users should be able to delete product images
 
-#Order 
-* User should be able to create order
+# Order
+* User should be able to create orders
