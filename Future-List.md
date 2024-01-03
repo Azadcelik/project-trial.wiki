@@ -22,6 +22,7 @@
 * User should be able to view products in shopping cart
 * User should be able to add products to their Shopping cart
 * Users should be able to delete products from their Shopping cart
+* Users should be able to preform a "transaction" to complete their purchase.
 
 # Product Images
 * Users should be able to view product images
@@ -29,5 +30,5 @@
 * Users should be able to update product images
 * Users should be able to delete product images
 
-# Order
-* User should be able to create orders
+# Past Order
+* Users should be able to view their past orders.
