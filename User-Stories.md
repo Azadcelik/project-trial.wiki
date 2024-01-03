@@ -112,3 +112,28 @@
   * When I view a comment I have made:
     * I can click on a "Delete" button.
       * So that I can remove my comment if I no longer wish it to be displayed.
+
+
+## Favorites
+
+### Adding to Favorites
+* As a logged in user, I want to add products to my favorites.
+  * When I'm viewing a product:
+    * I can click on an heart icon.
+    * After adding a product to favorites:
+      * I would like to see some form of confirmation (like a change in the icon  appearance).
+        * So that I know the product has been added to my favorites list.
+
+### Viewing Favorites
+* As a logged in user, I want to view my list of favorite products.
+  * When I'm on the `/favorites` page or a similar section in my account:
+    * I can see a list or gallery of all the products I've marked as favorites.
+      * So that I can easily find and revisit the products I am interested in.
+
+### Removing from Favorites
+* As a logged in user, I want to remove products from my favorites.
+  * When I'm viewing my list of favorites:
+    * I can click on a heart icon.
+    * After removing a product from favorites:
+      * I would like to see the product immediately disappear from my favorites list.
+        * So that I can easily manage my favorites list.
