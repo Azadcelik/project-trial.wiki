@@ -164,6 +164,12 @@
         * So that I can manage the items in my shopping cart before checkout.
 
 
+### Checking Out
+
+* As a logged-in or logged-out user, I want to check out with the items in my shopping cart.
+    * A "Check Out" button is visible in the shopping cart view.
+        * Clicking on it leads to a secure checkout process.
+              * After confirming the details, I receive an order confirmation with a summary.
 
 
 
