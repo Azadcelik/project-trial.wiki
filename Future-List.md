@@ -32,3 +32,12 @@
 
 # Past Order
 * Users should be able to view their past orders.
+
+
+# Bonus: Search
+* Users should be able to search for Products.
+* Users should be able to view the results of their search.
+
+# Bonus: Past Orders/Reorder
+* Users should be able to view their past orders.
+* Users should be able to reorder any of their past orders.
