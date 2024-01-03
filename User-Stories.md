@@ -82,3 +82,33 @@
       * So that I can manage my product listings effectively.
 
 
+
+## Comments
+
+### Posting Comments
+* As a logged in user, I want to post comments on products.
+  * When I'm on a product detail page:
+    * I can enter my comment in a comment box and submit it.
+    * After submitting a valid comment:
+      * I would like to see my comment appear under the product.
+        * So that I can engage with the product and its community.
+
+### Viewing Comments
+* As a logged in or logged out user, I want to view comments on products.
+  * When I'm on a product detail page:
+    * I can scroll through the comments section to read comments made by other users.
+      * So that I can understand the community's views and experiences with the product.
+
+### Editing Comments
+* As a logged in user, I want to edit my comments.
+  * When I view a comment I have made:
+    * I can click on an "Edit" button.
+    * After editing and submitting my comment with valid data:
+      * I would like to see the updated comment in place.
+        * So that I can correct or update my thoughts on the product.
+
+### Deleting Comments
+* As a logged in user, I want to delete my comments.
+  * When I view a comment I have made:
+    * I can click on a "Delete" button.
+      * So that I can remove my comment if I no longer wish it to be displayed.
