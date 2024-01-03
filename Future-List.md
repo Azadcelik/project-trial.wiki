@@ -24,16 +24,6 @@
 * Users should be able to delete products from their Shopping cart
 * Users should be able to preform a "transaction" to complete their purchase.
 
-# Product Images
-* Users should be able to view product images
-* Users should be able to create product images
-* Users should be able to update product images
-* Users should be able to delete product images
-
-# Past Order
-* Users should be able to view their past orders.
-
-
 # Bonus: Search
 * Users should be able to search for Products.
 * Users should be able to view the results of their search.
