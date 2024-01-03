@@ -164,30 +164,6 @@
         * So that I can manage the items in my shopping cart before checkout.
 
 
-## Product Images
 
-### Adding Images to Products
-* As a logged in user, I want to add images to my products.
-  * When I'm on the product editing or creation page:
-    * I can upload images through an "Add Image" button.
-    * After successfully uploading images:
-      * I would like to see the uploaded images displayed as thumbnails.
-        * So that I can visually confirm the product images have been added.
-
-### Viewing Product Images
-* As a logged in or logged out user, I want to view images of products.
-  * When I'm on a product detail page:
-    * I can view all the images associated with the product, ideally carousel format.
-      * So that I can get a better understanding of the product’s appearance and features.
-
-### Updating Images of Products
-* As a logged in user, I want to update images of my products.
-  * When I'm managing my product listings:
-    * I can replace an existing image by uploading a new one through an "Update" button .
-    * After successfully updating an image:
-      * I would like to see the new image replace the old one immediately.
-        * So that my product listings are always displaying the most current images.
-
-### Removing Images from Products
 
 
