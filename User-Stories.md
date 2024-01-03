@@ -137,3 +137,28 @@
     * After removing a product from favorites:
       * I would like to see the product immediately disappear from my favorites list.
         * So that I can easily manage my favorites list.
+
+
+## Shopping Cart
+
+### Adding Items to Cart
+* As a logged in or logged out user, I want to add products to my shopping cart.
+  * When I'm viewing a product:
+    * I can click on an "Add to Cart" button.
+    * After adding a product to the cart:
+      * I would like to see a confirmation (such as a change in the cart icon.
+        * So that I know the product has been successfully added to my shopping cart.
+
+### Viewing Cart Items
+* As a logged in or logged out user, I want to view items in my shopping cart.
+  * When I'm on the `/shopping-cart` page or access shopping cart through side bar:
+    * I can see a list or gallery of all the products currently in my cart.
+      * So that I can review my potential purchases and proceed to checkout.
+
+### Removing Items from Cart
+* As a logged in user, I want to remove products from my shopping cart.
+  * When I'm viewing my shopping cart:
+    * I can click on a "Remove from Cart" button or icon next to each product.
+    * After removing a product from the cart:
+      * I would like to see the product immediately disappear from the cart.
+        * So that I can manage the items in my shopping cart before checkout.
